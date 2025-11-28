@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login & Registration</title>
+    <style>
+        .page { display: none; }
+        .active { display: block; }
+        body { font-family: Arial; }
+        table { border-collapse: collapse; width: 50%; }
+        th, td { border: 1px solid black; padding: 8px; }
+    </style>
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="login" class="page active">
+    <h2>Student Login</h2>
+
+    <label>Email:</label>
+    <input type="email"><br><br>
+
+    <label>Password:</label>
+    <input type="password"><br><br>
+
+    <button>Login</button><br><br>
+
+    <a href="#" onclick="show('register')">Go to Registration</a>
+</div>
+
+<!-- REGISTRATION PAGE -->
+<div id="register" class="page">
+    <h2>Student Registration</h2>
+
+    <label>Name:</label>
+    <input type="text" id="name"><br><br>
+
+    <label>Email:</label>
+    <input type="email" id="email"><br><br>
+
+    <label>ID No:</label>
+    <input type="text" id="idno"><br><br>
+
+    <label>Course:</label>
+    <input type="text" id="course"><br><br>
+
+    <label>Department:</label>
+    <input type="text" id="dept"><br><br>
+
+    <label>Phone:</label>
+    <input type="text" id="phone"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="pass"><br><br>
+
+    <button onclick="saveDetails()">Register</button><br><br>
+
+    <a href="#" onclick="show('login')">Back to Login</a>
+</div>
+
+<!-- DETAILS PAGE -->
+<div id="details" class="page">
+    <h2>Registered Details</h2>
+
+    <table>
+        <tr><th>Name</th><td id="d_name"></td></tr>
+        <tr><th>Email</th><td id="d_email"></td></tr>
+        <tr><th>ID No</th><td id="d_idno"></td></tr>
+        <tr><
